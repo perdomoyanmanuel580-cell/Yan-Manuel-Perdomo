@@ -1,0 +1,6 @@
+{
+  "name": "NODO",
+  "description": "Plataforma de video vertical descentralizada, local-first y sin anuncios, con subida sin límite de duración, firma criptográfica y enlaces a Google, YouTube, Facebook e Instagram.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
